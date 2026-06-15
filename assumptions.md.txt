@@ -1,0 +1,16 @@
+# Assumptions
+
+- User has a valid Gmail account.
+- User is logged into Gmail.
+- Internet connection is stable.
+- Recipient email address is valid.
+- Gmail service is available.
+- Latest version of a supported browser is used.
+
+# Scope
+
+Testing Gmail compose functionality to send an email with:
+
+Subject: Incubyte
+
+Body: QA test for Incubyte
